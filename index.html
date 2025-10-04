@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard Favoris — Tuiles</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Small custom tweaks */
+    .tile { transition: transform .12s ease, box-shadow .12s ease; }
+    .tile:hover { transform: translateY(-6px); }
+    .favicon { width:36px; height:36px; border-radius:6px; background:#fff; display:inline-flex; align-items:center; justify-content:center; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen p-6">
+  <div class="max-w-6xl mx-auto">
+    <header class="mb-6">
+      <h1 class="text-2xl font-semibold">Dashboard Favoris</h1>
+      <p class="text-sm text-slate-600">Affiche tes favoris Chrome en pages par dossier — glisser-déposer le fichier exporté <code>bookmarks.html</code> pour (ré)importer.</p>
+    </header>
+
+    <div class="flex gap-3 mb-6">
+      <input id="fileInput" type="file" accept="text/html" class="hidden" />
+      <button id="btnUpload" class="px-3 py-2 rounded bg-indigo-600 text-white">Importer bookmarks.html</button>
+      <button id="btnLoadJSON" class="px-3 py-2 rounded bg-emerald-600 text-white">Charger bookmarks.json</button>
+      <button id="btnDownloadJSON" class="px-3 py-2 rounded bg-slate-200">Télécharger JSON</button>
+      <button id="btnClear" class="px-3 py-2 rounded bg-red-500 text-white">Réinitialiser</button>
+      <div class="ml-auto flex items-center gap-3">
+        <input id="search" placeholder="Recherche rapide..." class="px-3 py-2 rounded border" />
+        <button id="btnSaveLocal" class="px-3 py-2 rounded bg-yellow-500">Sauvegarder local</button>
+      </div>
+    </div>
+
+    <nav id="breadcrumbs" class="mb-4 text-sm text-slate-600"></nav>
+
+    <main>
+      <section id="folders" class="mb-6 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4"></section>
+      <section id="tiles" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4"></section>
+    </main>
+
+    <footer class="mt-8 text-sm text-slate-500">Instructions: exporte tes favoris Chrome (Gestionnaire de favoris → Exporter). Pour rendre la mise à jour mensuelle automatique sur GitHub Pages, remplace le fichier <code>bookmarks.json</code> dans ton dépôt et pousse les modifications.</footer>
+  </div>
+
+  <script>
+  // --- Data structures ---
+  let root = null; // parsed JSON structure
+  let currentPath = []; // array of folder names (stack)
+
+  // --- Helpers ---
+  const el = id => document.getElementById(id);
+
+  function makeFolder(name){ return { name: name||'root', urls: [], folders: [] }; }
+
+  // Parse Chrome bookmarks HTML (export) into nested JS object
+  function parseBookmarksHtml(htmlString){
+    const parser = new DOMParser();
+    const doc = parser.parseFromString(htmlString, 'text/html');
+    const dl = doc.querySelector('dl');
+    if(!dl) return makeFolder('root');
+
+    function walkDL(dlNode){
+      const node = makeFolder('');
+      let child = dlNode.firstElementChild;
+      while(child){
+        if(child.tagName.toLowerCase() === 'dt'){
+          const h3 = child.querySelector('h3');
+          const a = child.querySelector('a');
+          const nestedDl = child.querySelector('dl');
+          if(h3){
+            const name = h3.textContent || 'Dossier';
+            const sub = makeFolder(name);
+            if(nestedDl) {
+              const deeper = walkDL(nestedDl);
+              sub.urls = deeper.urls;
+              sub.folders = deeper.folders;
+            }
+            node.folders.push(sub);
+          } else if(a){
+            node.urls.push({ title: a.textContent || a.getAttribute('href'), url: a.getAttribute('href') });
+          }
+        }
+        child = child.nextElementSibling;
+      }
+      return node;
+    }
+
+    const result = makeFolder('Favoris');
+    const parsed = walkDL(dl);
+    result.folders = parsed.folders || [];
+    result.urls = parsed.urls || [];
+    return result;
+  }
+
+  // Utility to find folder by path
+  function folderByPath(pathArray){
+    let node = root;
+    for(const p of pathArray){
+      const found = node.folders.find(f => f.name === p);
+      if(!found) return null;
+      node = found;
+    }
+    return node;
+  }
+
+  // Render functions
+  function render(){
+    const foldersContainer = el('folders');
+    const tilesContainer = el('tiles');
+    const breadcrumbs = el('breadcrumbs');
+    foldersContainer.innerHTML = '';
+    tilesContainer.innerHTML = '';
+
+    const cur = folderByPath(currentPath) || root;
+
+    // breadcrumbs
+    const parts = [{name: root.name||'Favoris', path: []}];
+    currentPath.forEach((p,i)=> parts.push({ name: p, path: currentPath.slice(0,i+1)}));
+    breadcrumbs.innerHTML = parts.map((p, i)=>{
+      if(i===parts.length-1) return `<span>${escapeHtml(p.name)}</span>`;
+      return `<a href="#" data-path='${JSON.stringify(p.path)}' class="text-indigo-600 hover:underline">${escapeHtml(p.name)}</a> &rsaquo; `;
+    }).join(' ');
+
+    // folders
+    for(const folder of cur.folders){
+      const countUrls = (countUrlsRec(folder));
+      const folderCard = document.createElement('button');
+      folderCard.className = 'tile group p-3 bg-white rounded-lg shadow hover:shadow-md text-left flex items-center gap-3';
+      folderCard.innerHTML = `
+        <div class="favicon bg-slate-100">📁</div>
+        <div class="flex-1">
+          <div class="font-medium truncate">${escapeHtml(folder.name)}</div>
+          <div class="text-xs text-slate-500">${countUrls} lien(s)</div>
+        </div>
+      `;
+      folderCard.addEventListener('click', ()=>{
+        currentPath.push(folder.name);
+        pushState(); render();
+      });
+      foldersContainer.appendChild(folderCard);
+    }
+
+    // urls
+    const searchQuery = el('search').value.trim().toLowerCase();
+    for(const u of cur.urls){
+      if(searchQuery && !( (u.title||'').toLowerCase().includes(searchQuery) || (u.url||'').toLowerCase().includes(searchQuery) )) continue;
+      const tile = document.createElement('a');
+      tile.className = 'tile group block p-3 bg-white rounded-lg shadow hover:shadow-md';
+      tile.href = u.url;
+      tile.target = '_blank';
+      tile.rel = 'noopener noreferrer';
+      const faviconUrl = `https://www.google.com/s2/favicons?sz=64&domain_url=${encodeURIComponent(u.url)}`;
+      tile.innerHTML = `
+        <div class="flex items-center gap-3">
+          <img src="${faviconUrl}" alt="favicon" class="w-9 h-9 rounded" onerror="this.style.display='none'" />
+          <div class="flex-1">
+            <div class="font-medium truncate">${escapeHtml(u.title||u.url)}</div>
+            <div class="text-xs text-slate-500 truncate">${escapeHtml(u.url)}</div>
+          </div>
+        </div>
+      `;
+      tilesContainer.appendChild(tile);
+    }
+
+    // If no items
+    if(cur.folders.length===0 && cur.urls.length===0){
+      tilesContainer.innerHTML = '<div class="text-slate-500">Ce dossier est vide.</div>';
+    }
+
+    // wire breadcrumbs links
+    breadcrumbs.querySelectorAll('a[data-path]').forEach(a=>{
+      a.addEventListener('click', (ev)=>{
+        ev.preventDefault();
+        const p = JSON.parse(a.getAttribute('data-path'));
+        currentPath = p;
+        pushState(); render();
+      });
+    });
+  }
+
+  function countUrlsRec(folder){
+    let c = (folder.urls||[]).length;
+    for(const f of folder.folders||[]) c += countUrlsRec(f);
+    return c;
+  }
+
+  function escapeHtml(s){ return String(s||'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'); }
+
+  // History state handling
+  function pushState(){
+    const state = { path: currentPath };
+    history.pushState(state, '', '');
+  }
+
+  window.addEventListener('popstate', (ev)=>{
+    if(ev.state && ev.state.path) { currentPath = ev.state.path; render(); }
+  });
+
+  // --- File handling UI ---
+  el('btnUpload').addEventListener('click', ()=> el('fileInput').click());
+  el('fileInput').addEventListener('change', async (e)=>{
+    const f = e.target.files[0];
+    if(!f) return;
+    const txt = await f.text();
+    root = parseBookmarksHtml(txt);
+    root.name = 'Favoris';
+    currentPath = [];
+    saveToLocal();
+    pushState(); render();
+    alert('Import OK — tu peux maintenant naviguer. Pour rendre permanent, télécharge le JSON et remplace bookmarks.json dans ton dépôt.');
+  });
+
+  el('btnLoadJSON').addEventListener('click', async ()=>{
+    // prompt user to choose bookmarks.json file
+    const inp = document.createElement('input'); inp.type='file'; inp.accept='application/json';
+    inp.addEventListener('change', async e=>{
+      const f = e.target.files[0]; if(!f) return;
+      const txt = await f.text();
+      try{ root = JSON.parse(txt); root.name = root.name || 'Favoris'; currentPath = []; saveToLocal(); pushState(); render(); }
+      catch(err){ alert('JSON invalide'); }
+    });
+    inp.click();
+  });
+
+  el('btnDownloadJSON').addEventListener('click', ()=>{
+    if(!root){ alert('Aucun favori chargé'); return; }
+    const data = JSON.stringify(root, null, 2);
+    const blob = new Blob([data], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a'); a.href = url; a.download = 'bookmarks.json'; document.body.appendChild(a); a.click(); a.remove();
+    URL.revokeObjectURL(url);
+  });
+
+  el('btnClear').addEventListener('click', ()=>{
+    if(confirm('Effacer la sauvegarde locale ?')){ localStorage.removeItem('favoris_dashboard'); root = null; currentPath=[]; render(); }
+  });
+
+  el('btnSaveLocal').addEventListener('click', ()=>{ saveToLocal(); alert('Sauvegardé en local (localStorage).'); });
+
+  el('search').addEventListener('input', ()=> render());
+
+  // Save & load from localStorage
+  function saveToLocal(){
+    if(!root) return;
+    localStorage.setItem('favoris_dashboard', JSON.stringify(root));
+  }
+  function loadFromLocal(){
+    const raw = localStorage.getItem('favoris_dashboard');
+    if(!raw) return false;
+    try{ root = JSON.parse(raw); root.name = root.name || 'Favoris'; return true; }catch(e){ return false; }
+  }
+
+  // Initial
+  (function init(){
+    if(!loadFromLocal()){
+      // try to load bookmarks.json next to the site
+      fetch('bookmarks.json').then(r=>{
+        if(r.ok) return r.json();
+        throw new Error('no json');
+      }).then(j=>{ root = j; root.name = root.name || 'Favoris'; render(); }).catch(()=>{
+        root = makeFolder('Favoris'); render();
+      });
+    }
+  })();
+
+  </script>
+</body>
+</html>
