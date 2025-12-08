@@ -1,68 +1,23 @@
 {
   "name": "Favoris",
-  "urls": [
-    {
-      "title": "Bookmark Manager - Chrome Web Store",
-      "url": "https://chrome.google.com/webstore/detail/bookmark-manager/gmlllbghnfkpflemihljekbapjopfjik/related"
-    },
-    {
-      "title": "Google",
-      "url": "https://www.google.fr/"
-    },
-    {
-      "title": "Capture Écran - Samsung Galaxy A3 [Résolu] ~ MORGAN Tips",
-      "url": "http://www.morgantips.com/2015/01/capture-ecran-samsung-galaxy-a3.html?m=1#.WZHrvYE6_qA"
-    },
-    {
-      "title": "Battlefy - Apex Legends Global Series Year 3",
-      "url": "https://battlefy.com/apex-legends-global-series-year-3/preseason/europe-middle-east-and-africa/6320f355da49246a6f51b871/round/4/match/30?game=all"
-    },
-    {
-      "title": "Clonew - Twitch",
-      "url": "https://m.twitch.tv/clonew"
-    },
-    {
-      "title": "Mexico 🌮 by Salomée | Polarsteps",
-      "url": "https://www.polarsteps.com/salomeec/9316033-mexico?s=C0ACC689-7BC8-42D0-9DAD-56BAFD0BEDA1"
-    },
-    {
-      "title": "LA FIN DU FILM - YouTube",
-      "url": "https://m.youtube.com/playlist?list=PLv1KZC6gJTFmfF7NIBX89ZLlfNq84l95G"
-    }
-  ],
+  "urls": [],
   "folders": [
     {
-      "name": "Barre de favoris",
+      "name": "Favoris",
       "urls": [
         {
-          "title": "https://cemantle.certitudes.org/",
-          "url": "https://cemantle.certitudes.org/"
-        },
-        {
-          "title": "https://cemantix.certitudes.org/",
-          "url": "https://cemantix.certitudes.org/"
-        },
-        {
-          "title": "https://www.synoptix.fr/",
-          "url": "https://www.synoptix.fr/"
-        },
-        {
-          "title": "Watch The Killer (2023) full HD - BiliBili",
-          "url": "https://www.bilibili.tv/en/video/4789205780530176"
-        },
-        {
-          "title": "Pass Recherche | BnF - Site institutionnel",
-          "url": "https://www.bnf.fr/fr/pass-recherche"
-        },
-        {
-          "title": "Ressources électroniques de presse | BnF - Site institutionnel",
-          "url": "https://www.bnf.fr/fr/ressources-electroniques-de-presse"
+          "title": "Série Breaking Bad saison 5 épisode 6 VOSTFR - VF",
+          "url": "https://papadustream.business/cat-series/drame-s/1105-breaking-bad-6d9/5-saison/6-episode.html"
         }
       ],
       "folders": [
         {
           "name": "X",
           "urls": [
+            {
+              "title": "Dashboard Favoris — Tuiles",
+              "url": "https://danzepet.github.io/fav1/"
+            },
             {
               "title": "Home - Bluesky",
               "url": "https://bsky.app/"
@@ -72,11 +27,11 @@
               "url": "https://www.instagram.com/?variant=following"
             },
             {
-              "title": "Deezer | Écoute de la musique en ligne | App de musique",
+              "title": "Deezer",
               "url": "https://www.deezer.com/fr/"
             },
             {
-              "title": "https://mastodon.social/home",
+              "title": "Mastodon",
               "url": "https://mastodon.social/home"
             },
             {
@@ -98,6 +53,14 @@
             {
               "title": "obsionstech - YouTube",
               "url": "https://www.youtube.com/@obsionstech"
+            },
+            {
+              "title": "Google Maps",
+              "url": "https://www.google.com/maps"
+            },
+            {
+              "title": "Twitch",
+              "url": "https://www.twitch.tv/"
             },
             {
               "title": "chatgpt",
@@ -167,6 +130,10 @@
             {
               "title": "ACCESRAPIDE",
               "url": "https://docs.google.com/spreadsheets/d/1QmYOuV91X-tSfIwA4Yo9UBibnwQJUZ6rCWQTVHNE5js/edit#gid=180414755"
+            },
+            {
+              "title": "Gmail",
+              "url": "https://mail.google.com/mail/u/0/#inbox"
             },
             {
               "title": "Tasks",
@@ -3109,6 +3076,14 @@
               "name": "JOB",
               "urls": [
                 {
+                  "title": "Search",
+                  "url": "https://gahub.sharepoint.com/"
+                },
+                {
+                  "title": "dashboardA3.pdf",
+                  "url": "https://gahub-my.sharepoint.com/personal/dpetiteau_groupe-atlantic_com/Documents/AA_JOB_onedrive/AA_TODO/Dashboard/dashboardA3.pdf"
+                },
+                {
                   "title": "Condeco -",
                   "url": "https://groupe-atlantic.condecosoftware.com/master.aspx"
                 },
@@ -3991,11 +3966,6 @@
                       "url": "https://www.twog.fr/tweet/gynecovotre-vagin-est-enorme-enormeenormeenormemeufouais-pff/"
                     }
                   ],
-                  "folders": []
-                },
-                {
-                  "name": "HM",
-                  "urls": [],
                   "folders": []
                 },
                 {
@@ -10437,21 +10407,6 @@
                   ],
                   "folders": [
                     {
-                      "name": "april",
-                      "urls": [],
-                      "folders": []
-                    },
-                    {
-                      "name": "ecouter",
-                      "urls": [],
-                      "folders": []
-                    },
-                    {
-                      "name": "alire",
-                      "urls": [],
-                      "folders": []
-                    },
-                    {
                       "name": "prince",
                       "urls": [
                         {
@@ -10482,6 +10437,32 @@
                 }
               ],
               "folders": [
+                {
+                  "name": "Bestof",
+                  "urls": [
+                    {
+                      "title": "Sara - Fleetwood Mac - Deezer",
+                      "url": "https://www.deezer.com/fr/show/48263"
+                    },
+                    {
+                      "title": "Episode 81 : Dubourg bros - Pardon GPT - Deezer",
+                      "url": "https://www.deezer.com/fr/show/6047627"
+                    },
+                    {
+                      "title": "Sara - Fleetwood Mac - Deezer",
+                      "url": "https://www.deezer.com/fr/show/1348632"
+                    },
+                    {
+                      "title": "Sara - Fleetwood Mac - Deezer",
+                      "url": "https://www.deezer.com/fr/show/3977147"
+                    },
+                    {
+                      "title": "Sara - Fleetwood Mac - Deezer",
+                      "url": "https://www.deezer.com/fr/show/1305562"
+                    }
+                  ],
+                  "folders": []
+                },
                 {
                   "name": "Sel_2023",
                   "urls": [
@@ -10844,16 +10825,36 @@
           "name": "2P",
           "urls": [
             {
+              "title": "https://cemantle.certitudes.org/",
+              "url": "https://cemantle.certitudes.org/"
+            },
+            {
+              "title": "https://cemantix.certitudes.org/",
+              "url": "https://cemantix.certitudes.org/"
+            },
+            {
+              "title": "https://www.synoptix.fr/",
+              "url": "https://www.synoptix.fr/"
+            },
+            {
+              "title": "Spider Solitaire (2 Suits)",
+              "url": "https://www.solitr.com/spider-solitaire-two-suits"
+            },
+            {
+              "title": "Hidden Objects 🕹️ Play on CrazyGames",
+              "url": "https://www.crazygames.com/game/hidden-objects"
+            },
+            {
+              "title": "(49) Twitch",
+              "url": "https://www.twitch.tv/"
+            },
+            {
               "title": "JX - Google Sheets",
               "url": "https://docs.google.com/spreadsheets/d/1f2ziJHNOq3aoOEh-gf2KWS9b44xudqUiE_j8-hB7Taw/edit?usp=drive_web&ouid=110534407226539274040"
             },
             {
               "title": "JX - Google Sheets",
               "url": "https://docs.google.com/spreadsheets/d/1f2ziJHNOq3aoOEh-gf2KWS9b44xudqUiE_j8-hB7Taw/edit#gid=1975538005"
-            },
-            {
-              "title": "Spider Solitaire (2 Suits)",
-              "url": "https://www.solitr.com/spider-solitaire-two-suits"
             },
             {
               "title": "Ma collection - Prime Gaming",
@@ -13118,6 +13119,10 @@
           "name": "2W",
           "urls": [
             {
+              "title": "Série Pluribus saison 1 épisode 2 VOSTFR - VF",
+              "url": "https://papadustream.business/cat-series/comedie-s/22154-pluribus/1-saison/2-episode.html"
+            },
+            {
               "title": "JustWatch - The Streaming Guide",
               "url": "https://www.justwatch.com/fr/lists/tv-show-tracking"
             },
@@ -13154,10 +13159,6 @@
             {
               "name": "en_cours",
               "urls": [
-                {
-                  "title": "Série BoJack Horseman saison 1 épisode 2 VOSTFR - VF",
-                  "url": "https://papadustream.dev/categorie-series/animation-s/1444-bojack-horseman/1-saison/2-episode.html"
-                },
                 {
                   "title": "QT8 : Tarantino en 8 films - Regarder le documentaire complet | ARTE",
                   "url": "https://www.arte.tv/fr/videos/092151-000-A/qt8-tarantino-en-8-films/"
@@ -13740,6 +13741,14 @@
                 {
                   "name": "SousTitres",
                   "urls": [
+                    {
+                      "title": "Breaking Bad Français sous-titres",
+                      "url": "https://www.opensubtitles.org/fr/ssearch/sublanguageid-fre/idmovie-31305"
+                    },
+                    {
+                      "title": "Sous-titres \"Breaking Bad\" I.F.T. - sous-titres français 1CD srt (fre)",
+                      "url": "https://www.opensubtitles.org/fr/subtitles/13007034/breaking-bad-i-f-t-fr"
+                    },
                     {
                       "title": "VLC HowTo/Adjust subtitle delay - VideoLAN Wiki",
                       "url": "https://wiki.videolan.org/VLC_HowTo/Adjust_subtitle_delay/"
@@ -15099,6 +15108,10 @@
                   "url": "https://docs.google.com/document/d/1Z53DIbHiRrba5qyGHUluUiIu6qM9NdAsei9m_oztsIg/edit?tab=t.0"
                 },
                 {
+                  "title": "Post by @prodigyrm.bsky.social — Bluesky",
+                  "url": "https://bsky.app/profile/prodigyrm.bsky.social/post/3m5zaqi7c5s2o"
+                },
+                {
                   "title": "NonoDarko: \"Fearless de Ronny Yu L'histoire romancée et extrapolée de Huo Yuan Jia, un des très grand maître d'arts martiaux, mais aussi les adieux de Jet Li aux films de wushu. Il n'a jamais été aussi fort, gracieux et virevoltant. C'est une vraie déclaration d'amour sur l'art du wushu.\" — Bluesky",
                   "url": "https://bsky.app/profile/nonodarko.bsky.social/post/3l72gecish22x"
                 },
@@ -15225,6 +15238,10 @@
                 {
                   "title": "Limbo - film 2021 - AlloCiné",
                   "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=290331.html"
+                },
+                {
+                  "title": "Halloween sur Netflix : dix films d’horreur pour flipper (et parfois rire) sur son canapé",
+                  "url": "https://www.telerama.fr/plateformes/halloween-sur-netflix-dix-films-d-horreur-pour-flipper-et-parfois-rire-sur-son-canape-4639-7017840.php?xtor=EPR-126&at_medium=newsletter&at_campaign=reveilculture"
                 }
               ],
               "folders": []
@@ -18864,24 +18881,6 @@
           ],
           "folders": [
             {
-              "name": "DEV",
-              "urls": [
-                {
-                  "title": "skills/github-pages: Create a site or blog from your GitHub repositories with GitHub Pages.",
-                  "url": "https://github.com/skills/github-pages"
-                },
-                {
-                  "title": "Nouvel onglet",
-                  "url": "http://127.0.0.1:5000/"
-                },
-                {
-                  "title": "ChatGPT - Site Web Favoris Chrome",
-                  "url": "https://chatgpt.com/share/67e7d021-4c74-800f-819b-c4c514700feb"
-                }
-              ],
-              "folders": []
-            },
-            {
               "name": "ST",
               "urls": [
                 {
@@ -19767,34 +19766,6 @@
             {
               "title": "Herbie en replay",
               "url": "https://www.france.tv/spectacles-et-culture/emissions-culturelles/6771460-herbie.html"
-            },
-            {
-              "title": "COURS C# - Module 1 - Introduction : Compiler et exécuter un programme C# - YouTube",
-              "url": "https://www.youtube.com/watch?v=Cn6gE6kQhmw&ab_channel=ChristopheMommer"
-            },
-            {
-              "title": "Titanic: Project 401",
-              "url": "https://www.titanichg.com/project-401"
-            },
-            {
-              "title": "Riviera Boutique",
-              "url": "https://rivieraferraille.boutique/"
-            },
-            {
-              "title": "Series 1, Episode 1 - 'Melon buffet.' | Full Episode | Taskmaster - YouTube",
-              "url": "https://www.youtube.com/watch?v=v4YhsooE5xY&list=PLRWvNQVqAeWLpNL3IpUsGUdbaOiCG026u"
-            },
-            {
-              "title": "Actress Roundtable: Angelina Jolie, Demi Moore, Zendaya, Zoe Saldaña, Mikey Madison & Tilda Swinton - YouTube",
-              "url": "https://www.youtube.com/watch?v=yG9KMfYfgEo&embeds_widget_referrer=https%3A%2F%2Fbsky.app%2F&embeds_referring_euri=https%3A%2F%2Fbsky.app%2F&embeds_referring_origin=https%3A%2F%2Fbsky.app&source_ve_path=Mjg2NjY"
-            },
-            {
-              "title": "Rosé & Bruno Mars - APT. [Traduction Française / VOSTFR] - YouTube",
-              "url": "https://www.youtube.com/watch?v=DI3hJtlJxCI"
-            },
-            {
-              "title": "ENQUETE. \"TrackingFiles\" : comment la vie privée de militaires, de diplomates et du personnel politique français est exposée par les données de géolocalisation",
-              "url": "https://www.francetvinfo.fr/internet/securite-sur-internet/enquete-trackingfiles-comment-la-vie-privee-de-militaires-de-diplomates-et-du-personnel-politique-francais-est-exposee-par-les-donnees-de-geolocalisation_7099947.html"
             }
           ],
           "folders": [
@@ -21295,6 +21266,168 @@
                 {
                   "title": "MAMI DIARRA - Bagnaigo (Live) - YouTube",
                   "url": "https://www.youtube.com/watch?v=oUuhh7u5LZs&ab_channel=MamiDiarraOfficiel"
+                },
+                {
+                  "title": "Titanic: Project 401",
+                  "url": "https://www.titanichg.com/project-401"
+                }
+              ],
+              "folders": []
+            },
+            {
+              "name": "oops17",
+              "urls": [
+                {
+                  "title": "Fnac Spectacles",
+                  "url": "https://www.fnacspectacles.com/artist/urbain/urbain-3324588/?affiliate=QLY"
+                },
+                {
+                  "title": "Herbie en replay | France TV",
+                  "url": "https://www.france.tv/spectacles-et-culture/emissions-culturelles/6771460-herbie.html"
+                },
+                {
+                  "title": "Gallery | Wildlife Photographer of the Year | Natural History Museum",
+                  "url": "https://www.nhm.ac.uk/wpy/gallery?tags=cat.pplschc"
+                },
+                {
+                  "title": "MEDICIS - MIRRORS ( new official video ) - YouTube",
+                  "url": "https://www.youtube.com/watch?v=kICVM_JP7RA&ab_channel=MEDICIS"
+                },
+                {
+                  "title": "Fête du court métrage 2025 : regardez “L’Île aux fleurs”, classique du documentaire redoutablement politique",
+                  "url": "https://www.telerama.fr/cinema/fete-du-court-metrage-2025-regardez-l-ile-aux-fleurs-classique-du-documentaire-redoutablement-politique-7024891.php"
+                },
+                {
+                  "title": "Voir le film Heretic 2025 en streaming VF ou VOSTFR Lebonstream",
+                  "url": "https://ledirectdelawebtv.fr/vf-51284-vostfr/stream-Heretic-2025.html"
+                },
+                {
+                  "title": "Make Or Break | The Lachy Doley Group | Lachy Doley",
+                  "url": "https://lachydoley.bandcamp.com/album/make-or-break"
+                },
+                {
+                  "title": "Leetchi - La cagnotte en ligne sécurisée - Création Gratuite",
+                  "url": "https://www.leetchi.com/fr/mes-cagnottes"
+                },
+                {
+                  "title": "Have I Been Pwned: Check if your email address has been exposed in a data breach",
+                  "url": "https://haveibeenpwned.com/"
+                },
+                {
+                  "title": "foule sentimentale tuto guitare - Recherche Google",
+                  "url": "https://www.google.com/search?q=foule+sentimentale+tuto+guitare&sca_esv=bd4c3cf80c4f952f&rlz=1C1ONGR_frFR956FR959&sxsrf=AE3TifMhW-gRJPE2qqqhBTm0zNhwtYio9Q%3A1748887337170&ei=Kec9aLuTCu-YkdUPvsW5OQ&ved=0ahUKEwj7y--DqdONAxVvTKQEHb5iLgcQ4dUDCBA&uact=5&oq=foule+sentimentale+tuto+guitare&gs_lp=Egxnd3Mtd2l6LXNlcnAiH2ZvdWxlIHNlbnRpbWVudGFsZSB0dXRvIGd1aXRhcmUyBRAAGIAEMggQABiABBiiBDIFEAAY7wUyBRAAGO8FSPcxULQGWIExcAR4AZABAJgBYqAB-AiqAQIxN7gBA8gBAPgBAZgCFaAC4gnCAgoQABiwAxjWBBhHwgIKEAAYgAQYFBiHAsICBhAAGBYYHsICBRAhGKABwgIKECMYgAQYJxiKBcICCBAuGIAEGNQCwgINEC4YgAQYsQMYFBiHAsICChAAGIAEGEMYigWYAwCIBgGQBgiSBwQyMC4xoAfRR7IHBDE2LjG4B8IJwgcIMC44LjEwLjPIB1w&sclient=gws-wiz-serp#fpstate=ive&vld=cid:84fcfbfd,vid:4NR7Ikhapbw,st:92"
+                },
+                {
+                  "title": "A LA RECHERCHE DU GOTY 2025 (Demos Steam Neo Fest) avec ackboo - YouTube",
+                  "url": "https://www.youtube.com/watch?v=NzpGvUHXX4M&ab_channel=CanardPCReplay"
+                },
+                {
+                  "title": "Poêlée de courgettes au curry",
+                  "url": "https://www.arosteguy.com/nos-recettes/19-poelee-de-courgettes-au-curry"
+                },
+                {
+                  "title": "Recette Courgettes à l'étouffée (facile, rapide)",
+                  "url": "https://www.cuisineaz.com/recettes/courgettes-a-l-etouffee-48670.aspx"
+                },
+                {
+                  "title": "Comment régler et entretenir ses freins à patins ? - YouTube",
+                  "url": "https://www.youtube.com/watch?v=u5zUTrNfvXo&ab_channel=GCNenFran%C3%A7ais"
+                },
+                {
+                  "title": "SALADE DE COURGETTES, recette facile et rapide - YouTube",
+                  "url": "https://www.youtube.com/watch?v=o-eluglCrCM&ab_channel=POPOTEetPOTAGER"
+                },
+                {
+                  "title": "FRA-POL - Finale (H) | Volleyball | Jeux Olympiques de Paris 2024",
+                  "url": "https://www.olympics.com/fr/video/fra-pol-finale-h-volleyball-jeux-olympiques-de-paris-2024"
+                },
+                {
+                  "title": "shellac band - Recherche Google",
+                  "url": "https://www.google.com/search?q=shellac+band&rlz=1C1ONGR_frFR956FR959&oq=shellac+ban&gs_lcrp=EgZjaHJvbWUqCggAEAAY4wIYgAQyCggAEAAY4wIYgAQyBwgBEC4YgAQyBggCEEUYOTIHCAMQABiABDIICAQQABgWGB4yCAgFEAAYFhgeMggIBhAAGBYYHjIICAcQABgWGB4yCAgIEAAYFhgeMggICRAAGBYYHtIBCDQwNTBqMGo0qAIAsAIB&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:0d9ead3e,vid:DZdechxGaFE,st:0"
+                },
+                {
+                  "title": "TOP 20 STRANGEST GUITAR SOLOS OF ALL TIME - YouTube",
+                  "url": "https://www.youtube.com/watch?v=6EzehYUhtT4&ab_channel=RickBeato"
+                },
+                {
+                  "title": "TOP 20 ROCK BASS INTROS OF ALL TIME - YouTube",
+                  "url": "https://www.youtube.com/watch?v=VqFbwbLQPsc&ab_channel=RickBeato"
+                },
+                {
+                  "title": "The Bear | Tunefind",
+                  "url": "https://www.tunefind.com/show/the-bear/season-4/265226"
+                },
+                {
+                  "title": "Bill Burr - Why do I do this - part 1 STFR - YouTube",
+                  "url": "https://www.youtube.com/watch?v=LcjoBJBN0fQ&ab_channel=ferise1"
+                },
+                {
+                  "title": "Vehicle Motion Cues pour Android - Télécharger",
+                  "url": "https://vehicle-motion-cues.fr.softonic.com/android"
+                },
+                {
+                  "title": "TUYO CHORDS by Rodrigo Amarante @ Ultimate-Guitar.Com",
+                  "url": "https://tabs.ultimate-guitar.com/tab/rodrigo-amarante/tuyo-chords-1764660"
+                },
+                {
+                  "title": "Norwegian Prog/Metal Band LEPROUS Covers \"Take On Me\" On The Spot - YouTube",
+                  "url": "https://www.youtube.com/watch?v=Te2MR6j5Qhg"
+                },
+                {
+                  "title": "Comment désherber le liseron ? - Gamm vert",
+                  "url": "https://www.gammvert.fr/conseils-idees/comment-desherber-le-liseron"
+                },
+                {
+                  "title": "Following — Bluesky",
+                  "url": "https://bsky.app/"
+                },
+                {
+                  "title": "Post de @vnrherzog.bsky.social — Bluesky",
+                  "url": "https://bsky.app/profile/vnrherzog.bsky.social/post/3lx7o7bscmk25"
+                },
+                {
+                  "title": "Sur l'A75, les travaux vont aussi faire leur rentrée | 7JAC",
+                  "url": "https://www.7joursaclermont.fr/a75-4/?cn-reloaded=1&cn-reloaded=1&cn-reloaded=1&cn-reloaded=1&cn-reloaded=1#respond"
+                },
+                {
+                  "title": "Instagram",
+                  "url": "https://www.instagram.com/sarah_anna_la/"
+                },
+                {
+                  "title": "Cette carte animée montre les flux en direct sur le réseau électrique français",
+                  "url": "https://www.revolution-energetique.com/actus/cette-carte-animee-montre-les-flux-en-direct-sur-le-reseau-electrique-francais/"
+                },
+                {
+                  "title": "River Runner Global",
+                  "url": "https://river-runner-global.samlearner.com/"
+                },
+                {
+                  "title": "Pass Recherche | BnF - Site institutionnel",
+                  "url": "https://www.bnf.fr/fr/pass-recherche"
+                },
+                {
+                  "title": "Ressources électroniques de presse | BnF - Site institutionnel",
+                  "url": "https://www.bnf.fr/fr/ressources-electroniques-de-presse"
+                },
+                {
+                  "title": "Godzilla — Wikipédia",
+                  "url": "https://fr.wikipedia.org/wiki/Godzilla"
+                },
+                {
+                  "title": "The World of the Dark Crystal : documentaire d'1h sur Youtube - News | Catsuka",
+                  "url": "https://www.catsuka.com/breves/2025-10-12/the-world-of-the-dark-crystal-documentaire-d-1h-sur-youtube"
+                },
+                {
+                  "title": "Du grand cinéma à petits prix",
+                  "url": "https://boutique.arte.tv/detail/fete-de-la-vod?utm_source=arte_boutique&utm_medium=top_teaser&utm_campaign=fvod_page_promo_top_teaser"
+                },
+                {
+                  "title": "Smote – The Linton Wyrm - YouTube",
+                  "url": "https://www.youtube.com/watch?v=fwLHdaFNywE"
+                },
+                {
+                  "title": "Post de @cedubeton.bsky.social — Bluesky",
+                  "url": "https://bsky.app/profile/cedubeton.bsky.social/post/3m3oyp53fqc22"
                 }
               ],
               "folders": []
@@ -21305,214 +21438,120 @@
           "name": "now",
           "urls": [
             {
-              "title": "Fnac Spectacles",
-              "url": "https://www.fnacspectacles.com/artist/urbain/urbain-3324588/?affiliate=QLY"
+              "title": "«Bruxism» de Grandma’s Ashes : jeunes filles en feu – Libération",
+              "url": "https://www.liberation.fr/culture/musique/bruxism-de-grandmas-ashes-jeunes-filles-en-feu-20251024_QQQ3GSGSBRHLTDITZXM6FL7QLM/?utm_medium=Social&at_medium=Social+Media&at_campaign=Facebook+SME&utm_source=Facebook&at_platform=Facebook#Echobox=1761330125"
             },
             {
-              "title": "Herbie en replay | France TV",
-              "url": "https://www.france.tv/spectacles-et-culture/emissions-culturelles/6771460-herbie.html"
+              "title": "Post by @leficus.bsky.social — Bluesky",
+              "url": "https://bsky.app/profile/leficus.bsky.social/post/3m3z3cki2yc2o"
             },
             {
-              "title": "Gallery | Wildlife Photographer of the Year | Natural History Museum",
-              "url": "https://www.nhm.ac.uk/wpy/gallery?tags=cat.pplschc"
+              "title": "Extrait archives M6 Video Bank // Björk - Bachelorette Live (Hit Machine - 1998) - YouTube",
+              "url": "https://www.youtube.com/watch?v=hqQ8q8txGBE&list=RDhqQ8q8txGBE&start_radio=1"
             },
             {
-              "title": "MEDICIS - MIRRORS ( new official video ) - YouTube",
-              "url": "https://www.youtube.com/watch?v=kICVM_JP7RA&ab_channel=MEDICIS"
+              "title": "ჩუბინა - YouTube",
+              "url": "https://www.youtube.com/watch?v=e3Rnsz7XWkk"
             },
             {
-              "title": "Fête du court métrage 2025 : regardez “L’Île aux fleurs”, classique du documentaire redoutablement politique",
-              "url": "https://www.telerama.fr/cinema/fete-du-court-metrage-2025-regardez-l-ile-aux-fleurs-classique-du-documentaire-redoutablement-politique-7024891.php"
+              "title": "Post by @chercheurjuteux.com — Bluesky",
+              "url": "https://bsky.app/profile/chercheurjuteux.com/post/3m42em4vphs2j"
             },
             {
-              "title": "Voir le film Heretic 2025 en streaming VF ou VOSTFR Lebonstream",
-              "url": "https://ledirectdelawebtv.fr/vf-51284-vostfr/stream-Heretic-2025.html"
+              "title": "Watch The Killer (2023) full HD - BiliBili",
+              "url": "https://www.bilibili.tv/en/video/4789205780530176"
             },
             {
-              "title": "Make Or Break | The Lachy Doley Group | Lachy Doley",
-              "url": "https://lachydoley.bandcamp.com/album/make-or-break"
+              "title": "As bestas",
+              "url": "https://boutique.arte.tv/detail/as-bestas"
             },
             {
-              "title": "Leetchi - La cagnotte en ligne sécurisée - Création Gratuite",
-              "url": "https://www.leetchi.com/fr/mes-cagnottes"
+              "title": "The Cure - \"A Forest\" @ Werchter Festival, july 1981 - YouTube",
+              "url": "https://www.youtube.com/watch?v=SXgN-7A1MXM&feature=youtu.be"
             },
             {
-              "title": "Have I Been Pwned: Check if your email address has been exposed in a data breach",
-              "url": "https://haveibeenpwned.com/"
+              "title": "•👑 CASTLE RAT 👑• Live 9/9/25 Ace of Cups, Columbus, OH (Complete Show) - YouTube",
+              "url": "https://www.youtube.com/watch?v=m9GT-bs5bHM"
             },
             {
-              "title": "foule sentimentale tuto guitare - Recherche Google",
-              "url": "https://www.google.com/search?q=foule+sentimentale+tuto+guitare&sca_esv=bd4c3cf80c4f952f&rlz=1C1ONGR_frFR956FR959&sxsrf=AE3TifMhW-gRJPE2qqqhBTm0zNhwtYio9Q%3A1748887337170&ei=Kec9aLuTCu-YkdUPvsW5OQ&ved=0ahUKEwj7y--DqdONAxVvTKQEHb5iLgcQ4dUDCBA&uact=5&oq=foule+sentimentale+tuto+guitare&gs_lp=Egxnd3Mtd2l6LXNlcnAiH2ZvdWxlIHNlbnRpbWVudGFsZSB0dXRvIGd1aXRhcmUyBRAAGIAEMggQABiABBiiBDIFEAAY7wUyBRAAGO8FSPcxULQGWIExcAR4AZABAJgBYqAB-AiqAQIxN7gBA8gBAPgBAZgCFaAC4gnCAgoQABiwAxjWBBhHwgIKEAAYgAQYFBiHAsICBhAAGBYYHsICBRAhGKABwgIKECMYgAQYJxiKBcICCBAuGIAEGNQCwgINEC4YgAQYsQMYFBiHAsICChAAGIAEGEMYigWYAwCIBgGQBgiSBwQyMC4xoAfRR7IHBDE2LjG4B8IJwgcIMC44LjEwLjPIB1w&sclient=gws-wiz-serp#fpstate=ive&vld=cid:84fcfbfd,vid:4NR7Ikhapbw,st:92"
+              "title": "Le passage d'Oklou chez Tiny Desk est la plus belle chose que vous écouterez cette semaine | Goûte Mes Disques",
+              "url": "https://www.goutemesdisques.com/news/article/le-passage-doklou-chez-tiny-desk-est-la-plus-belle-chose-que-vous-ecouterez-cette-semaine/"
             },
             {
-              "title": "A LA RECHERCHE DU GOTY 2025 (Demos Steam Neo Fest) avec ackboo - YouTube",
-              "url": "https://www.youtube.com/watch?v=NzpGvUHXX4M&ab_channel=CanardPCReplay"
+              "title": "Heavens-Above",
+              "url": "https://www.heavens-above.com/"
             },
             {
-              "title": "Poêlée de courgettes au curry",
-              "url": "https://www.arosteguy.com/nos-recettes/19-poelee-de-courgettes-au-curry"
+              "title": "3D Solar System Viewer | TheSkyLive",
+              "url": "https://theskylive.com/3dsolarsystem"
             },
             {
-              "title": "Recette Courgettes à l'étouffée (facile, rapide)",
-              "url": "https://www.cuisineaz.com/recettes/courgettes-a-l-etouffee-48670.aspx"
+              "title": "Central Test",
+              "url": "https://next.centraltest.com/keyplayer/index"
             },
             {
-              "title": "Comment régler et entretenir ses freins à patins ? - YouTube",
-              "url": "https://www.youtube.com/watch?v=u5zUTrNfvXo&ab_channel=GCNenFran%C3%A7ais"
+              "title": "Central Test",
+              "url": "https://next.centraltest.com/keyplayer/index"
             },
             {
-              "title": "SALADE DE COURGETTES, recette facile et rapide - YouTube",
-              "url": "https://www.youtube.com/watch?v=o-eluglCrCM&ab_channel=POPOTEetPOTAGER"
+              "title": "app.centraltest.com/assessment/report?refInterfaceId=1&passationContractId=19259124",
+              "url": "https://app.centraltest.com/assessment/report?refInterfaceId=1&passationContractId=19259124"
             },
             {
-              "title": "FRA-POL - Finale (H) | Volleyball | Jeux Olympiques de Paris 2024",
-              "url": "https://www.olympics.com/fr/video/fra-pol-finale-h-volleyball-jeux-olympiques-de-paris-2024"
+              "title": "Breaking Bad | Tunefind",
+              "url": "https://www.tunefind.com/show/breaking-bad/season-4/8914"
             },
             {
-              "title": "shellac band - Recherche Google",
-              "url": "https://www.google.com/search?q=shellac+band&rlz=1C1ONGR_frFR956FR959&oq=shellac+ban&gs_lcrp=EgZjaHJvbWUqCggAEAAY4wIYgAQyCggAEAAY4wIYgAQyBwgBEC4YgAQyBggCEEUYOTIHCAMQABiABDIICAQQABgWGB4yCAgFEAAYFhgeMggIBhAAGBYYHjIICAcQABgWGB4yCAgIEAAYFhgeMggICRAAGBYYHtIBCDQwNTBqMGo0qAIAsAIB&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:0d9ead3e,vid:DZdechxGaFE,st:0"
+              "title": "Erik Satie - Gnossiennes 1-6 - YouTube",
+              "url": "https://www.youtube.com/watch?time_continue=107&v=y7kvGqiJC4g&embeds_widget_referrer=https%3A%2F%2Fbsky.app%2F&embeds_referring_euri=https%3A%2F%2Fbsky.app%2F&embeds_referring_origin=https%3A%2F%2Fbsky.app&source_ve_path=Mjg2NjY"
             },
             {
-              "title": "TOP 20 STRANGEST GUITAR SOLOS OF ALL TIME - YouTube",
-              "url": "https://www.youtube.com/watch?v=6EzehYUhtT4&ab_channel=RickBeato"
+              "title": "How to Install and Configure Git and GitHub on Ubuntu (Linux) - YouTube",
+              "url": "https://www.youtube.com/watch?v=bc3_FL9zWWs"
             },
             {
-              "title": "TOP 20 ROCK BASS INTROS OF ALL TIME - YouTube",
-              "url": "https://www.youtube.com/watch?v=VqFbwbLQPsc&ab_channel=RickBeato"
-            },
-            {
-              "title": "The Bear | Tunefind",
-              "url": "https://www.tunefind.com/show/the-bear/season-4/265226"
-            },
-            {
-              "title": "Bill Burr - Why do I do this - part 1 STFR - YouTube",
-              "url": "https://www.youtube.com/watch?v=LcjoBJBN0fQ&ab_channel=ferise1"
-            },
-            {
-              "title": "Vehicle Motion Cues pour Android - Télécharger",
-              "url": "https://vehicle-motion-cues.fr.softonic.com/android"
-            },
-            {
-              "title": "TUYO CHORDS by Rodrigo Amarante @ Ultimate-Guitar.Com",
-              "url": "https://tabs.ultimate-guitar.com/tab/rodrigo-amarante/tuyo-chords-1764660"
-            },
-            {
-              "title": "Norwegian Prog/Metal Band LEPROUS Covers \"Take On Me\" On The Spot - YouTube",
-              "url": "https://www.youtube.com/watch?v=Te2MR6j5Qhg"
-            },
-            {
-              "title": "Comment désherber le liseron ? - Gamm vert",
-              "url": "https://www.gammvert.fr/conseils-idees/comment-desherber-le-liseron"
-            },
-            {
-              "title": "Following — Bluesky",
-              "url": "https://bsky.app/"
-            },
-            {
-              "title": "Post de @vnrherzog.bsky.social — Bluesky",
-              "url": "https://bsky.app/profile/vnrherzog.bsky.social/post/3lx7o7bscmk25"
-            },
-            {
-              "title": "Sur l'A75, les travaux vont aussi faire leur rentrée | 7JAC",
-              "url": "https://www.7joursaclermont.fr/a75-4/?cn-reloaded=1&cn-reloaded=1&cn-reloaded=1&cn-reloaded=1&cn-reloaded=1#respond"
-            },
-            {
-              "title": "Instagram",
-              "url": "https://www.instagram.com/sarah_anna_la/"
-            },
-            {
-              "title": "Cette carte animée montre les flux en direct sur le réseau électrique français",
-              "url": "https://www.revolution-energetique.com/actus/cette-carte-animee-montre-les-flux-en-direct-sur-le-reseau-electrique-francais/"
+              "title": "Jazz Band Covers Nirvana On The Spot (Ft. Ulysses Owens Jr.) - YouTube",
+              "url": "https://www.youtube.com/watch?v=3pYHCGYJbw0"
             }
           ],
           "folders": []
         },
         {
-          "name": "bad",
+          "name": "job",
           "urls": [
             {
-              "title": "Results | TotalEnergies BWF World Championships 2025",
-              "url": "https://bwfworldchampionships.bwfbadminton.com/results/5261/totalenergies-bwf-world-championships-2025/draw/ws"
+              "title": "Offre Responsable pole architecture | emploi Lyon (69 - Rhône)",
+              "url": "https://www.emploi-collectivites.fr/offre-emploi-territoriale-ville-lyon/responsable-pole-architecture-102244"
             },
             {
-              "title": "BWF TV - YouTube",
-              "url": "https://www.youtube.com/c/bwftv"
-            },
-            {
-              "title": "La chaîne L'Équipe en direct - Live TV",
-              "url": "https://www.lequipe.fr/tv/videos/live/k5TgcOKBUTM2KnqwBWC"
-            },
-            {
-              "title": "TotalEnergies BWF World Championships 2025 | Day 2 | Court 2 | Round of 64/Round of 32 - YouTube",
-              "url": "https://www.youtube.com/watch?v=9EPMgZt_8ZA&ab_channel=BWFTV"
-            },
-            {
-              "title": "TotalEnergies BWF World Championships 2025 | Day 2 | Court 3 | Round of 64/Round of 32 - YouTube",
-              "url": "https://www.youtube.com/watch?v=Wd4TIzHrau0&ab_channel=BWFTV"
-            },
-            {
-              "title": "TotalEnergies BWF World Championships 2025 | Day 2 | Court 4 | Round of 64/Round of 32 - YouTube",
-              "url": "https://www.youtube.com/watch?v=uyEOp6zxhOU&ab_channel=BWFTV"
-            }
-          ],
-          "folders": []
-        }
-      ]
-    },
-    {
-      "name": "Marque-pages non classés",
-      "urls": [],
-      "folders": []
-    },
-    {
-      "name": "Importés",
-      "urls": [
-        {
-          "title": "Guide des stations de radio",
-          "url": "http://www.microsoft.com/isapi/redir.dll?prd=windows&sbp=mediaplayer&plcid=&pver=6.1&os=&over=&olcid=&clcid=&ar=Media&sba=RadioBar&o1=&o2=&o3="
-        },
-        {
-          "title": "MSN.com",
-          "url": "http://www.microsoft.com/isapi/redir.dll?prd=ie&pver=6&ar=IStart"
-        }
-      ],
-      "folders": [
-        {
-          "name": "Barre de favoris",
-          "urls": [
-            {
-              "title": "EcoFree France - Moteur de recherche écologique pour aider la planète - Chaque geste compte",
-              "url": "http://ecofree.org/"
-            },
-            {
-              "title": "Personnaliser les liens",
-              "url": "http://go.microsoft.com/fwlink/?LinkId=53540"
-            },
-            {
-              "title": "Windows Media",
-              "url": "http://www.microsoft.com/isapi/redir.dll?prd=ie&ar=windowsmedia"
-            },
-            {
-              "title": "Windows",
-              "url": "http://www.microsoft.com/isapi/redir.dll?prd=ie&ar=windows"
+              "title": "Offres d'emploi | emploi-territorial.fr",
+              "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-dept=085&search-sous-fam-metier=A701"
             }
           ],
           "folders": []
         },
         {
-          "name": "Sites Web Microsoft",
+          "name": "DEV",
           "urls": [
             {
-              "title": "Internet Explorer 7 - Présentation rapide",
-              "url": "http://go.microsoft.com/fwlink/?LinkId=68919"
+              "title": "GitHub",
+              "url": "https://github.com/"
             },
             {
-              "title": "Site Internet Explorer sur Microsoft.com",
-              "url": "http://go.microsoft.com/fwlink/?LinkId=72186"
+              "title": "skills/github-pages: Create a site or blog from your GitHub repositories with GitHub Pages.",
+              "url": "https://github.com/skills/github-pages"
             },
             {
-              "title": "Windows Marketplace",
-              "url": "http://go.microsoft.com/fwlink/?LinkId=72411"
+              "title": "Application web favoris",
+              "url": "https://chatgpt.com/c/68e117a9-0650-8328-915d-d1a58149719d"
+            },
+            {
+              "title": "Nouvel onglet",
+              "url": "http://127.0.0.1:5000/"
+            },
+            {
+              "title": "ChatGPT - Site Web Favoris Chrome",
+              "url": "https://chatgpt.com/share/67e7d021-4c74-800f-819b-c4c514700feb"
             }
           ],
           "folders": []
